@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>destructuring & spread</title>
+  </head>
+  <body>
+    <script>
+      let student = {
+  name: "meru",
+  age: 5,
+  dept: "soft"
+      };
+      //destructuring
+      let {name, dept} = student;
+      console.log(name);
+      console.log(dept);
+      //spread
+      let info = ["js","git"];
+      let skills = ["html","css"];
+      let allskills = [...student,...skills,"DB"];
+      console.log(allskills);
+      
+      //destructuring : taking values out of an array or object & putting them into variables 
+      //spread (...) taking items from an array or object and spreading them into another array or object
+      
+    </script>
+  </body>
+</html>
