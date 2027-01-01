@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Form Handling</title>
+  </head>
+  <body>
+    <h1 id="head">Meru Tech Registration</h1>
+    
+    <form id="form">
+   <input id="name" type="text"
+      placeholder="Enter ur name">
+    <input id="age" type="number"
+      placeholder="Enter ur age">
+    <button type="submit">submit</button>
+    
+    </form>
+    <p id="para"></p>
+      <script>
+   let form = 
+     document.getElementById("form");
+
+    form.addEventListener("submit",
+      function(event) {
+        event.preventDefault();
+
+        let name = 
+ document.getElementById("name").value;
+
+      let age = 
+   document.getElementById("age").value;
+
+        document.getElementById("para").textContent = 
+       "Welcome "+ name+"! "+" You are "+ age+" years old.";
+        
+      });
+     
+      // Form handling means collecting information entered by a user and processing it with JavaScript.
+    </script>
+  </body>
+</html>
