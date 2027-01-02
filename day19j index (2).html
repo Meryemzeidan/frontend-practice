@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Form Handling</title>
+    <style> 
+      #head {
+        text-align: center;
+        font-family: 'Courier New', Courier, monospace;
+        color:hwb(240 17% 35%);
+      }
+      #form{
+        border:2px solid skyblue;
+        border-radius: 20px;
+        margin:20px;
+      }
+      #button{
+        margin-bottom: 20px;
+        margin-left: 130px;
+        border-radius: 20px;
+        height: 20px;
+        color:hwb(240 15% 26%);
+        height: 30px;
+        transition: background-color 5s;
+      }
+      #button:hover{
+        background-color:hwb(272 24% 47%);
+        color:hwb(287 30% 29%);
+      }
+      #name{
+        margin-top: 20px;
+        margin-left: 70px;
+        border-radius: 20px;
+        height: 20px; 
+      }
+      #age{
+        margin-top: 20px;
+        margin-left: 70px;
+        border-radius: 20px;
+        height: 20px;
+      }
+      #para {
+        text-align: center;
+        color:hwb(188 15% 26%) ;
+      }
+    </style>
+  </head>
+  <body>
+    <h1 id="head">Meru.dev Registration</h1>
+    
+    <form id="form">
+   <input id="name" type="text"
+      placeholder="Enter ur name">
+    <input id="age" type="number"
+      placeholder="Enter ur age">
+      <br> <br>
+    <button id="button" type="submit">submit</button>
+    
+    </form>
+    <p id="para"></p>
+      <script>
+   let form = 
+     document.getElementById("form");
+
+    form.addEventListener("submit",
+      function(event) {
+        event.preventDefault();
+
+        let name = 
+ document.getElementById("name").value;
+
+      let age = 
+   document.getElementById("age").value;
+
+        if( name === ""){
+          document.getElementById("para").textContent = "Please enter your name."
+        }
+        else if(age === ""){
+          document.getElementById("para").textContent = " please enter your age."
+        }
+        else {
+        document.getElementById("para").textContent = 
+       "yellooww & welcome "+ name+" ! "+" You are "+ age+" years old.";
+        }
+      });
+     //Validation means checking whether the information entered by the user is acceptable.
+    </script>
+  </body>
+</html>
